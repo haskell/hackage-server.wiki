@@ -99,14 +99,14 @@ simpleHTTP $ msum
 
 Here are some example results that cover all of the branches.
 
-|| /help || help ||
-|| /help/me/ || help ||
-|| /content || 404 ||
-|| /content/index/ || index ||
-|| /content/index/help || 404 ||
-|| /content/telephone || 404 ||
-|| /content/internet || other internet ||
-|| /omg || 404 ||
+    /help                 help
+    /help/me/             help
+    /content              404
+    /content/index/       index
+    /content/index/help   404
+    /content/telephone    404
+    /content/internet     other internet
+    /omg                  404
 
 Routing URIs isn't enough, though: it's also important to select certain ways to response to certain HTTP methods, like GET or POST. These are defined in Happstack as constructors of the Method type, and they can be used with:
 
