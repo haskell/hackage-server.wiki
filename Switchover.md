@@ -1,3 +1,5 @@
+![May be out of date](http://www.edsko.net/util/outofdate.png)
+
 Roadmap for hackage-server and the eventual switch to it.
 
 ## Stability
