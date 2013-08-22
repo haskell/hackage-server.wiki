@@ -1,4 +1,4 @@
-![May be out of date](http://www.edsko.net/util/outofdate.png)
+![May be out of date](http://www.edsko.net/util/maybeoutofdate.png)
 
 ### `HackageModule` and `HackageFeature`
 
