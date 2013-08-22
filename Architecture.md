@@ -15,5 +15,5 @@ If you'd like to learn about the internals of the server and extend it:
  * [[Architecture: Happstack]]: a primer for Happstack usage
  * [[Architecture: Resource]]: Hackage's routing system
  * [[Architecture: Extras]]: extra functionality the server uses
- * [[Architecture: Hook]]: summary of hooks and filters
+ * [[Architecture: Hooks]]: summary of hooks and filters
  * [[Architecture: Backup]]: implement backup/restore functionality
