@@ -1,3 +1,5 @@
+![May be out of date](http://www.edsko.net/util/outofdate.png)
+
 ### `HackageModule` and `HackageFeature`
 
 All that the server needs to know about a feature is in the `HackageModule` type:
