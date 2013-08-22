@@ -92,8 +92,8 @@ This section is all out of date!
 
 Currently there are a few remaining points to be dealt with before a migration to the new codebase can be considered,
 
- * [query:"status=new|assigned|reopened&component=Hackage 2 server" Active tickets against Hackage 2]
- * [wiki:HackageDB] and [wiki:HackageToDo]
+ * [Active tickets against Hackage 2](https://github.com/haskell/hackage-server/issues)
+ * [HackageDB](http://hackage.haskell.org/trac/hackage/wiki/HackageDB) and [HackageToDo](http://hackage.haskell.org/trac/hackage/wiki/HackageToDo)
  * Documentation needs love
 
 Some further context regarding the state of the project can be found in,
