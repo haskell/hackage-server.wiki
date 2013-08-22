@@ -1,3 +1,5 @@
+![May be out of date](http://www.edsko.net/util/outofdate.png)
+
 Happstack is a web framework for Haskell. happstack-server provides utilities for responding to HTTP requests. happstack-state provides persistent storage of native Haskell datatypes.
 
 The information below is subject to change for major Happstack releases. It's a very rough guide; the documentation is of course a good place to start too.
