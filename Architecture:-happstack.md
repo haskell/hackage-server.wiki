@@ -1,4 +1,4 @@
-![May be out of date](http://www.edsko.net/util/outofdate.png)
+![May be out of date](http://www.edsko.net/util/maybeoutofdate.png)
 
 Happstack is a web framework for Haskell. happstack-server provides utilities for responding to HTTP requests. happstack-state provides persistent storage of native Haskell datatypes.
 
