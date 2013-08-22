@@ -1,3 +1,5 @@
+![May be out of date](http://www.edsko.net/util/outofdate.png)
+
 This page describes the new Hackage server. 
 
 You can play with the public testing instance or run your own instance locally.
