@@ -1,3 +1,5 @@
+![May be out of date](http://www.edsko.net/util/outofdate.png)
+
 hackage-server is based on a modular architecture which encourages a
 full-fledged REST-based public interface and not just a collection of scripts.
 
