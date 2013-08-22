@@ -1,4 +1,4 @@
-![May be out of date](http://www.edsko.net/util/outofdate.png)
+![May be out of date](http://www.edsko.net/util/maybeoutofdate.png)
 
 hackage-server has the ability to perform periodic backups (snapshots) of the server state at a given time. Data is exported and imported per feature, so a file "spammers.csv" from a spam feature would end up at "export/spam/spammers.csv" if the backup tarball were unzipped. Backups are distinct from happstack-state's persistent storage: the data in them is only representative of the server state at the time it was created, and instead of serializing data in binary, it is stored in simple text formats, like CSV, which humans can view and edit. This ensures data can be recovered easily, a harder task with binary data.
 
