@@ -1,4 +1,4 @@
-![May be out of date](http://www.edsko.net/util/outofdate.png)
+![May be out of date](http://www.edsko.net/util/maybeoutofdate.png)
 
 The core hook types are defined in `Distribution.Server.Hook`, but they are available from a variety of features.
 
