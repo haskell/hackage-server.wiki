@@ -101,11 +101,11 @@ Some further context regarding the state of the project can be found in,
  * http://www.haskell.org/pipermail/haskell-cafe/2012-February/099422.html
 
 ### Documentation 
- * [wiki:HackageDB/2.0/OldURIs] - the documents and scripts in hackage-scripts' directory tree
- * [wiki:HackageDB/2.0/URIs] - the planned new URIs and how to interact with them
- * [wiki:HackageDB/2.0/Architecture] - ideas and implementations for internal code organization
- * [wiki:HackageDB/2.0/CommandLine] - how to use the command line interface
- * [wiki:HackageDB/2.0/Switchover] - Roadmap for hackage-server and the eventual switch to it.
+ * [[Old URIs]] - the documents and scripts in hackage-scripts' directory tree
+ * [[URIs]] - the planned new URIs and how to interact with them
+ * [[Architecture]] - ideas and implementations for internal code organization
+ * [[Command Line]] - how to use the command line interface
+ * [[Switchover]] - Roadmap for hackage-server and the eventual switch to it.
 
 
 ### People to ask
