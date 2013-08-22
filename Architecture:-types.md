@@ -1,6 +1,6 @@
 ### `HackageModule` and `HackageFeature`
 
-All that the server needs to know about a feature is in the !HackageModule type:
+All that the server needs to know about a feature is in the `HackageModule` type:
 
 ```Haskell
 data HackageModule = HackageModule {
@@ -13,7 +13,7 @@ data HackageModule = HackageModule {
 
 The name should be an alphabetical string, preferrably just one word, which shouldn't conflict with other features' names.
 
-The `[Resource]` field is the most important one: it defines which pages the feature will serve. If you make a `Resource` at "/animal/:type/:name", then visiting `http://website.com/animal/monkey/alexander` will ask that Resource what the best response is.
+The `[Resource]` field is the most important one: it defines which pages the feature will serve. If you make a `Resource` at `/animal/:type/:name`, then visiting `http://website.com/animal/monkey/alexander` will ask that Resource what the best response is.
 
 The two backup fields, which are both optional, can be used to export and import a human-readable representation of a feature's data. This is not used for persistent state (since happstack-state is), only for periodic snapshots.
 
