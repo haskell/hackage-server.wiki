@@ -11,9 +11,9 @@ lines of source code.
 
 If you'd like to learn about the internals of the server and extend it:
 
- * [wiki:HackageDB/2.0/Architecture/Types]: the core server types
- * [wiki:HackageDB/2.0/Architecture/Happstack]: a primer for Happstack usage
- * [wiki:HackageDB/2.0/Architecture/Resource]: Hackage's routing system
- * [wiki:HackageDB/2.0/Architecture/Extras]: extra functionality the server uses
- * [wiki:HackageDB/2.0/Architecture/Hook]: summary of hooks and filters
- * [wiki:HackageDB/2.0/Architecture/Backup]: implement backup/restore functionality
+ * [[Architecture: Types]]: the core server types
+ * [[Architecture: Happstack]]: a primer for Happstack usage
+ * [[Architecture: Resource]]: Hackage's routing system
+ * [[Architecture: Extras]]: extra functionality the server uses
+ * [[Architecture: Hook]]: summary of hooks and filters
+ * [[Architecture: Backup]]: implement backup/restore functionality
