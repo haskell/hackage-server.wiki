@@ -1,4 +1,4 @@
-![May be out of date](http://www.edsko.net/util/outofdate.png)
+![May be out of date](http://www.edsko.net/util/maybeoutofdate.png)
 
 The way to route a given URI to a given page is through a `Resource`. Each `HackageModule` has a list of them it expects the server to serve. Routing is done particularly through a URI specification string, similar to the kind used by Ruby on Rails, Pylons, and other web frameworks.
 
