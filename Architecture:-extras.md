@@ -1,3 +1,5 @@
+![May be out of date](http://www.edsko.net/util/outofdate.png)
+
 The following are useful extra things provided by hackage-server.
 
 ## Resources
