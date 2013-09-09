@@ -6,7 +6,7 @@ You can play with the public testing instance or run your own instance locally.
 
 ### Public testing instance
 
-http://new-hackage.haskell.org/
+http://beta.hackage.haskell.org/
 
 We are doing live mirroring from the main hackage to this instance. It updates approximately every 30 minutes.
 
