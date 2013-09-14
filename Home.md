@@ -29,8 +29,8 @@ cabal build
 
 The following commands run the server in the current build tree:
 
-    dist/build/hackage-server/hackage-server init --static-dir=static/
-    dist/build/hackage-server/hackage-server run  --static-dir=static/
+    dist/build/hackage-server/hackage-server init --static-dir=datafiles/
+    dist/build/hackage-server/hackage-server run  --static-dir=datafiles/
 
 By default the server runs on port `8080` with the following settings:
 
@@ -54,7 +54,7 @@ To reset everything, kill the server and delete the server state:
 rm -rf state/
 ```
 
-Note that the `static/` and `state/` directories differ: `static` is for static html and other files. The `state` directory holds information about the database, using `acid-state`.
+Note that the `datafiles/` and `state/` directories differ: `datafiles` is for static html and other files. The `state` directory holds information about the database, using `acid-state`.
 
 ### Creating users & uploading packages
 
