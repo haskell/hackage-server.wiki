@@ -18,7 +18,7 @@ In addition, factis research have kindly been providing us with another VM to ru
 To build the latest Hackage code:
 
 ```bash
-darcs get http://code.haskell.org/hackage-server/
+git clone https://github.com/haskell/hackage-server/
 cd hackage-server
 cabal install --only-dependencies [--dry-run]
 cabal configure -O0
