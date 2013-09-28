@@ -20,7 +20,7 @@ To build the latest Hackage code:
 ```bash
 git clone https://github.com/haskell/hackage-server/
 cd hackage-server
-cabal install --only-dependencies [--dry-run]
+cabal install --only-dependencies
 cabal configure -O0
 cabal build
 ```
