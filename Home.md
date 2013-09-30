@@ -72,7 +72,7 @@ Currently there is no restriction on registering, but only an admin user can gra
  * trustees `http://localhost:8080/packages/trustees/` -- trustees can do janitorial work on all packages
  * mirrors `http://localhost:8080/packages/mirrorers/` -- for special mirroring clients that are trusted to upload packages
  * per-package maintainer groups `http://localhost:8080/package/foo/maintainers` -- users allowed to upload packages
-* uploaders `http://localhost:8080/packages/uploaders/` -- for uploading new packages
+ * uploaders `http://localhost:8080/packages/uploaders/` -- for uploading new packages
 
 ### Mirroring
 
