@@ -7,7 +7,7 @@ To reset a user's password:
 * Check the email address associated with the account at http://hackage.haskell.org/user/:user/name-contact
 * Email the password to the associated email, asking to change it at the url from step 1.
 
-If the user doesn't have access to the associate email address anymore:
+If the user doesn't have access to the associates email address anymore:
 * Verify by some other means (github, mailing list) that the new email address corresponds to the hackage account.
 * Send the password to the new email address.
 * Update the associated email address. Currently there is no html form for this. You can use this curl command:
