@@ -116,3 +116,8 @@ You should join the [cabal-devel](http://www.haskell.org/mailman/listinfo/cabal-
 As for specific people, ask Duncan (dcoutts on irc) and Matt (Gracenotes on irc). Duncan knows the general design ideas and strategy. Matt did his GSoC project last year on improving the server.
 
 There is a `#hackage` irc channel where you will find some interested people.
+
+
+### Administrating users on hackage.haskell.org
+
+ * [[Resetting a user's password]]
