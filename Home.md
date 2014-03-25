@@ -121,3 +121,7 @@ There is a `#hackage` irc channel where you will find some interested people.
 ### Administrating users on hackage.haskell.org
 
  * [[Resetting a user's password]]
+
+### Making a release
+
+See the separate [[Making a release]] page for instruction on how to make a release and update http://hackage.haskell.org/. This is obviously only for people with permission to make a release!
