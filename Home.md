@@ -1,18 +1,3 @@
-![May be out of date](http://www.edsko.net/util/maybeoutofdate.png)
-
-This page describes the new Hackage server. 
-
-You can play with the public testing instance or run your own instance locally.
-
-### Public testing instance
-
-http://beta.hackage.haskell.org/
-
-We are doing live mirroring from the main hackage to this instance. It updates approximately every 30 minutes.
-
-In addition, factis research have kindly been providing us with another VM to run a public test instance of the new hackage server code.
-
-
 ### Installing
 
 To build the latest Hackage code:
@@ -86,20 +71,6 @@ To try it out:
     hackage-mirror http://hackage.haskell.org http://admin:admin@localhost:8080
 
 This will do a one-time sync, and will bail out at the first sign of trouble. You can also do more robust and continuous mirroring. Use the flag `--continuous`. It will sync every 30 minutes (configurable with `--interval`). In this mode it carries on even when some packages cannot be mirrored for some reason and remembers them so it doesn't try them again and again. You can force it to try again by deleting the state files it mentions.
-
-### Current TODOs
-
-This section is all out of date!
-
-Currently there are a few remaining points to be dealt with before a migration to the new codebase can be considered,
-
- * [Active tickets against Hackage 2](https://github.com/haskell/hackage-server/issues)
- * [HackageDB](http://hackage.haskell.org/trac/hackage/wiki/HackageDB) and [HackageToDo](http://hackage.haskell.org/trac/hackage/wiki/HackageToDo)
- * Documentation needs love
-
-Some further context regarding the state of the project can be found in,
- * http://www.haskell.org/pipermail/cabal-devel/2011-October/007803.html
- * http://www.haskell.org/pipermail/haskell-cafe/2012-February/099422.html
 
 ### Documentation 
  * [[Old URIs]] - the documents and scripts in hackage-scripts' directory tree
