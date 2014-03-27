@@ -4,7 +4,9 @@ This page describes how to make a release of the Hackage server and how to updat
 
 TODO
 
-## Starting a testing instance for http://beta.hackage.haskell.org.
+## Starting a testing instance
+
+To run on http://beta.hackage.haskell.org.
 
 ```
 hackage-server run \
