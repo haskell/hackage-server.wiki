@@ -11,7 +11,8 @@ lease of the Hackage server and how to update the instance running on http://hac
 ```
 /srv/hackage
  |
- \-- bin/ # A set of bash scripts, which conveniently start the server binaries in lib/ with pre-configured arguments. bin/ itself is a symlink to /srv/hackage/git/private/bin
+ \-- bin/ # A set of bash scripts, which conveniently start the server binaries in lib/ with pre-configured arguments. 
+          # bin/ itself is a symlink to /srv/hackage/git/private/bin
  |
  \-- git/ # Hackage server source code, extra scripts
      |
