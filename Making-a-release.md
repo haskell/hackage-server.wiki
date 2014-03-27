@@ -42,12 +42,6 @@ The init scripts automatically run `/srv/hackage/bin/hackage-{mirror,server,buil
 
 TODO
 
-## Starting a testing instance for http://beta.hackage.haskell.org.
-
-## Building the release
-
-TODO
-
 ## Testing
 
 TODO
