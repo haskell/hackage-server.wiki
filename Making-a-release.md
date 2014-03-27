@@ -55,10 +55,10 @@ hackage-server run \
   --port=8082 \
   --ip=127.0.0.1 \
   --base-uri=http://hackage.haskell.org:82 \
-  --state-dir=/home/hvr/tmp/state/ \
+  --state-dir=/home/hackage-test/state/ \
   --static-dir=/srv/hackage/var/server/datafiles \
   -v \
-  --tmp-dir=/home/hvr/tmp/state/tmp
+  --tmp-dir=/home/hackage-test/state/tmp
 ```
 
 ## Uploading the package to Hackage
