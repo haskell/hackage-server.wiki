@@ -23,3 +23,12 @@ Note: **You must be part of the `hackage` and `hackage-build` groups.** Ask Aust
 ```
 
 The init scripts automatically run `/srv/hackage/bin/hackage-{server,builder}` for you, so there's no special configuration needed.
+
+Sometimes things go wrong at the nginx proxy level and so do not appear in the hackage-server logs. For example this can happen if the server runs out of disk space on the partition where nginx keeps its temp files.
+
+The nginx logs live at:
+```
+/var/log/nginx/access.log
+/var/log/nginx/error.log
+```
+TODO: these files belong to the adm group, not the hackage group. Need to work out how to fix that permanently.
