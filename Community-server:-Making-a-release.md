@@ -32,7 +32,7 @@ We currently deploy the binaries and the data files in different ways.
 
 Currently this is not a very useful distinction since the server caches the the templates, but if we just add a feature to notify the server to re-read them then we could deploy updated data files without updating or restarting the server.
 
-The `/srv/hackage/var/server/datafiles` is just a symlink to `/srv/hackage/git/public/datafiles`. So to update the data files, do a git pull in `/srv/hackage/git/public` (which is the the `central-server` branch of course).
+The `/srv/hackage/var/server/datafiles` is just a symlink to `/srv/hackage/git/public/datafiles`. So to update the data files, do a git pull in `/srv/hackage/git/public` (which is the `central-server` branch of course).
 
     cd /srv/hackage/git/public
     git pull
