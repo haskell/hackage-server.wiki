@@ -9,6 +9,7 @@ Currently, the download count is the farthest statistics go on hackage. It is ex
 - for a specific package, package downloads per day, over time
 - package downloads/uploads per day, over time
 - a pie chart of package licenses
+- [user-agent statistics](https://github.com/haskell/cabal/pull/1834) (cabal version, os, arch), provided  by cabal-install starting from 1.20.x
 - some metrics that could let us see how fast some "Categories" grow compared to the others
 - if the reverse dep code is usable (it's disabled by default right? especially on the main server), we could even display some statistics from there (most depended on packages, which is a metric we use to judge trustworthiness)
 - people might come up with crazy ideas of uses for these statistics, and we want a way for them to easily access that data, provided they don't abuse it.
