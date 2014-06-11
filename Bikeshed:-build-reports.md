@@ -51,3 +51,22 @@ Really far off ideas
 --------------------
 
 * Travis integration -- so we can report test results as well
+
+* HPC coverage
+
+
+IRC meeting 2014-06-11
+----------------------
+
+* Important question is "Why did the docs fail to build?"
+    + To answer this, add an "is doc builder" flag to the report. Only clients with permission to upload docs can provide this field. Status indicator links to the latest report with this flag set.
+
+* Add timestamp to reports, at least for non-anonymous ones.
+
+* Build report parser needs to be re-written eventually.
+
+* Distinction between "anonymous" and "non-anonymous" reports
+    + They must be treated differently, since there can be literally heaps of the former
+    + Ignore anonymous reports regarding solver failures -- too much newbie spam
+
+* cabal-install doesn't generate reports on solver failures. It would be nice to know which combinations of dependencies work and which don't, so we can adjust the package file to suit.
