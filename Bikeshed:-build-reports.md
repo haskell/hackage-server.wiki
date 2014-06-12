@@ -39,10 +39,20 @@ If there are no reports yet:
 
 ### List of reports
 
-TODO
+Simple list of entries. A key/value list, like the attributes on the package front page, should be enough.
+
+Dependencies should be in the form `PACKAGE == VERSION`, for consistency and copypastability.
+
+It would be nice to have a "Generate cabal.config" button next to the dependency list, so that users can easily reproduce the build.
 
 
 ### Individual report
+
+Summary displayed at top of page, in the same way as in the list, with the build log shown below.
+
+
+Plan
+----
 
 TODO
 
