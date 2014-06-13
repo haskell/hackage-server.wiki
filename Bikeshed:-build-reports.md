@@ -56,13 +56,15 @@ Plan
 
 * Implement reports list
 
-* Rewrite parser and add date field
+* Rewrite parser
 
 * Add status indicator to package page
 
 --------
 
 Next week:
+
+* Add a date field
 
 * Implement individual report display
 
