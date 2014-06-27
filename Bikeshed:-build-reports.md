@@ -54,19 +54,15 @@ Summary displayed at top of page, in the same way as in the list, with the build
 Plan
 ----
 
-* Implement reports list
+* <del>Implement reports list</del>
 
-* Rewrite parser
+* <del>Rewrite parser</del>
+
+* <del>Add a date field</del>
+
+* <del>Implement individual report display</del>
 
 * Add status indicator to package page
-
---------
-
-Next week:
-
-* Add a date field
-
-* Implement individual report display
 
 * Add "is doc builder" flag
     + Modify status indicator to use this
