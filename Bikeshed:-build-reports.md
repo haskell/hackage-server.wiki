@@ -1,18 +1,15 @@
 Use cases
 ---------
 
-In (roughly) descending order of importance:
+* Maintainer: The documentation hasn't come up yet. What's wrong?
+    + Build status
+    + Link to latest doc builder report
+    + Only include reports submitted by the doc builder
 
-* Did it build?
-    + On the server?
-    + On other people's machines?
-
-* If it failed, where's the build log?
-
-* Does it have docs?
-    + Uploaded automatically, or manually?
-
-* What was it built with (GHC and Cabal version, dependencies, architecture and OS)?
+* User: I want to use this package. Will it build on my machine?
+    + Build date
+    + Link to latest report, regardless of origin
+    + Include all reports, regardless of origin
 
 
 Tentative design
