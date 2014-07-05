@@ -19,6 +19,10 @@ Tentative design
 
 Add "Build status" field in the package description.
 
+If doc build not attempted:
+
+> Documentation build pending. No successful builds reported so far. [all 2 reports]
+
 If doc build failed:
 
 > Documentation build failed [log]. No successful builds reported so far. [all 2 reports]
