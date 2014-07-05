@@ -17,11 +17,24 @@ Tentative design
 
 ### Status indicator
 
-Add "Build status" field in the package description. Field value is in the format:
+Add "Build status" field in the package description.
 
-> Succeeding/failing as of 2014-05-13 [last success] [last failure] [all 42 reports]
+If doc build failed:
 
-* Succeeding/failing links to relevant report.
+> Documentation build failed [log]. No successful builds reported so far. [all 2 reports]
+
+If docs uploaded manually:
+
+> Documentation build failed [log]. Docs provided by maintainer. No successful builds reported so far. [all 2 reports]
+
+If doc build passed:
+
+> Documentation build successful [log]. Last success reported on 2014-05-05. [all 3 reports]
+
+* Status is split into two section: the doc builder section and the user-submitted section.
+    + The former is targeted at maintainers. It only checks reports from the Hackage build bot. The question is: *Why doesn't this package have docs?*
+        - We ascertain the source via a "doc-builder" flag in the report type. Only reports from the bot include this flag.
+    + The latter is targeted at users. It checks reports from all sources, regardless of origin. The question is: *Will this package build on my system?* While this is undecidable in general, report data is a good approximation.
 
 * Only one successful report should be needed for "succeeding" status. A missing C library, or Cabal hell, or a cosmic ray triggering a bug in the CPU shouldn't be reason to invalidate the whole package.
 
