@@ -25,8 +25,6 @@ Build status is split into two sections:
 
 ### Documentation status
 
-Add "Docs status" field to package description.
-
 If doc build not attempted:
 
 > Documentation build pending
@@ -49,8 +47,6 @@ If doc build passed:
 
 
 ### Build summary
-
-Add "Build status" field to package description.
 
 If there are no reports yet:
 
