@@ -27,19 +27,19 @@ Build status is split into two sections:
 
 If doc build not attempted:
 
-> Documentation build pending
+> Docs pending
 
 If doc build failed:
 
-> Documentation build failed [log]
+> Docs not available [log]
 
 If docs uploaded manually:
 
-> Documentation build failed [log]; docs built manually
+> Docs uploaded by maintainer [log]
 
 If doc build passed:
 
-> Documentation build successful [log]
+> Docs available [log]
 
 * Only one successful report should be needed for "succeeding" status. A missing C library, or Cabal hell, or a cosmic ray triggering a bug in the CPU shouldn't be reason to invalidate the whole package.
 
