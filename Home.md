@@ -14,8 +14,8 @@ cabal build
 
 The following commands run the server in the current build tree:
 
-    dist/build/hackage-server/hackage-server init --static-dir=datafiles/
-    dist/build/hackage-server/hackage-server run  --static-dir=datafiles/
+    cabal run -- hackage-server init --static-dir=datafiles/
+    cabal run -- hackage-server run  --static-dir=datafiles/
 
 By default the server runs on port `8080` with the following settings:
 
@@ -65,8 +65,8 @@ There is a program included in the hackage-server package called hackage-mirror.
 
 To try it out:
 
-  2. Add a user to the mirrorers group by navigating to http://localhost:8080/packages/mirrorers/
-  3. Run the client with the two server URLs and credentials for the server you want to mirror to. For example, if the server is running locally and your mirrorer is the default "admin" user with password "admin" then do:
+  1. Add a user to the mirrorers group by navigating to http://localhost:8080/packages/mirrorers/
+  2. Run the client with the two server URLs and credentials for the server you want to mirror to. For example, if the server is running locally and your mirrorer is the default "admin" user with password "admin" then do:
 
     hackage-mirror http://hackage.haskell.org http://admin:admin@localhost:8080
 
@@ -84,7 +84,7 @@ This will do a one-time sync, and will bail out at the first sign of trouble. Yo
 
 You should join the [cabal-devel](http://www.haskell.org/mailman/listinfo/cabal-devel) mailing list. There are a number of people there who are interested or are working on bits of hackage. That's the place to ask questions, post patches for review etc.
 
-As for specific people, ask Duncan (dcoutts on irc) and Matt (Gracenotes on irc). Duncan knows the general design ideas and strategy. Matt did his GSoC project last year on improving the server.
+As for specific people, ask Duncan (dcoutts on irc) and Matt (Gracenotes on irc). Duncan knows the general design ideas and strategy. Matt did his GSoC project in 2012 on improving the server.
 
 There is a `#hackage` irc channel where you will find some interested people.
 
