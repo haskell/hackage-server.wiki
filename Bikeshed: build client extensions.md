@@ -10,7 +10,7 @@ See https://github.com/haskell/hackage-server/issues/69.
 
 * Changed metadata. Users can modify the bounds of existing packages so that a past dependency failure may no longer apply.
 
-* New packages. Similarly, a maintainer may accidentally upload a package before releasing one of its dependencies.
+* New packages. Similarly, a maintainer may accidentally upload a package before releasing one of its dependencies. Any builds in the intervening period will fail, but builds afterward may succeed.
 
 
 Solution
