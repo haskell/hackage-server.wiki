@@ -70,6 +70,8 @@ To try it out:
 
     hackage-mirror http://hackage.haskell.org http://admin:admin@localhost:8080
 
+(Note: hackage-server must be running for mirroring to occur)
+
 This will do a one-time sync, and will bail out at the first sign of trouble. You can also do more robust and continuous mirroring. Use the flag `--continuous`. It will sync every 30 minutes (configurable with `--interval`). In this mode it carries on even when some packages cannot be mirrored for some reason and remembers them so it doesn't try them again and again. You can force it to try again by deleting the state files it mentions.
 
 ### Documentation 
