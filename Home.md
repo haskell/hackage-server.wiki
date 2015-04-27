@@ -74,6 +74,16 @@ To try it out:
 
 This will do a one-time sync, and will bail out at the first sign of trouble. You can also do more robust and continuous mirroring. Use the flag `--continuous`. It will sync every 30 minutes (configurable with `--interval`). In this mode it carries on even when some packages cannot be mirrored for some reason and remembers them so it doesn't try them again and again. You can force it to try again by deleting the state files it mentions.
 
+### Building Documentation
+
+There is another program included in the hackage-server package called hackage-build. It's used to build all documentation for new packages on a given hackage-server.
+
+To use it:
+
+  1. Add a user to the trustees group by navigating to http://localhost:8080/packages/trustees/
+  2. Run hackage-build init: `hackage-build init http://localhost:8080`. It will prompt you for a username and password to use when uploading documentation.
+  3. Run hackage-build build: `hackage-build build`. The available flags can be viewed via `--help`
+
 ### Documentation 
  * [[Old URIs]] - the documents and scripts in hackage-scripts' directory tree
  * [[URIs]] - the planned new URIs and how to interact with them
