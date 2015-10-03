@@ -68,7 +68,9 @@ To try it out:
   1. Add a user to the mirrorers group by navigating to http://localhost:8080/packages/mirrorers/
   2. Run the client with the two server URLs and credentials for the server you want to mirror to. For example, if the server is running locally and your mirrorer is the default "admin" user with password "admin" then do:
 
+    ```
     hackage-mirror http://hackage.haskell.org http://admin:admin@localhost:8080
+    ```
 
 (Note: hackage-server must be running for mirroring to occur)
 
