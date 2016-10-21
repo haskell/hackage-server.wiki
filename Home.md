@@ -59,22 +59,50 @@ Currently there is no restriction on registering, but only an admin user can gra
  * per-package maintainer groups `http://localhost:8080/package/foo/maintainers` -- users allowed to upload packages
  * uploaders `http://localhost:8080/packages/uploaders/` -- for uploading new packages
 
+
 ### Mirroring
 
-There is a program included in the hackage-server package called hackage-mirror. It's intended to enable syncing all the packages from one server to another, e.g. getting all the packages from the old hackage and uploading them to a local instance of a hackage-server.
+There is a client program included in the hackage-server package called
+hackage-mirror. It's intended to run against two servers, syncing all the
+packages from one to the other, e.g. getting all the packages from the old
+hackage and uploading them to a local instance of a hackage-server.
 
 To try it out:
 
-  1. Add a user to the mirrorers group by navigating to http://localhost:8080/packages/mirrorers/
-  2. Run the client with the two server URLs and credentials for the server you want to mirror to. For example, if the server is running locally and your mirrorer is the default "admin" user with password "admin" then do:
+1. On the target server, add a user to the mirrorers group via
+   http://localhost:8080/packages/mirrorers/
+1. Create a config file that contains the source and target
+   servers. Assuming you are cloning the packages on
+   <http://hackage.haskell.org> locally, create the file servers.cfg:
+```
+source "hackage"
+  uri: http://hackage.haskell.org
+  type: hackage2
 
-    ```
-    hackage-mirror http://hackage.haskell.org http://admin:admin@localhost:8080
-    ```
+target "mirror"
+  uri: http://admin:admin@localhost:8080/
+  type: local
 
-(Note: hackage-server must be running for mirroring to occur)
+  post-mirror-hook: "shell command to execute"
+```
+Recognized types are hackage2, secure and local. The target server name was displayed when you ran
+```bash
+   hackage-server run.
+```
 
-This will do a one-time sync, and will bail out at the first sign of trouble. You can also do more robust and continuous mirroring. Use the flag `--continuous`. It will sync every 30 minutes (configurable with `--interval`). In this mode it carries on even when some packages cannot be mirrored for some reason and remembers them so it doesn't try them again and again. You can force it to try again by deleting the state files it mentions.
+1. Run the client, pointing to the config file:
+
+```bash
+hackage-mirror servers.cfg
+```
+
+This will do a one-time sync, and will bail out at the first sign of
+trouble. You can also do more robust and continuous mirroring. Use the
+flag `--continuous`. It will sync every 30 minutes (configurable with
+`--interval`). In this mode it carries on even when some packages
+cannot be mirrored for some reason and remembers them so it doesn't
+try them again and again. You can force it to try again by deleting
+the state files it mentions.
 
 ### Building Documentation
 
