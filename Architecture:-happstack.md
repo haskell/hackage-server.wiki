@@ -167,37 +167,41 @@ guessContentTypeM :: Monad m => MimeMap -> FilePath -> m String
 
 You can write `serveFile (asContentType "/text/plain") "/path/to/file"` or use the guessing function with `mimeTypes :: MimeMap`. Make sure you're generating the path to the file yourself (use `System.FilePath.Posix`), rather than letting the user provide it.
 
-## happstack-state
+## safecopy
 
-### Making a data structure work with happstack-state
+Hackage server uses [acid-state](http://hackage.haskell.org/package/acid-state) for persistent data and [safecopy](http://hackage.haskell.org/package/safecopy-0.9.4.3/docs/Data-SafeCopy.html) for managing migrations. You can find many examples of `acid-state` usage in that project's [github repository](https://github.com/acid-state/acid-state/tree/master/examples).
 
-All it takes to store a Hackage data structure to be stored is to make a Serialize instance for it, defined in `Happstack.Data.Serialize`. 
+### Making a data structure work with `safecopy`
+
+To store a Hackage data structure you will need to make a [`SafeCopy`](http://hackage.haskell.org/package/safecopy-0.9.4.3/docs/Data-SafeCopy.html#t:SafeCopy) instance for it. 
 
 ```Haskell
-class (Typeable a, Version a) => Serialize a where
+class SafeCopy a where
     getCopy :: Contained (Get a)
     putCopy :: a -> Contained Put
 ```
 
-This also requires a Typeable and Version instance. Typeable is pretty simple: use the `DeriveDataTypeable` extension of GHC. You'll need all of the component parts of a data structure to be `Typeable` to use it.
-
-A basic Version instance is:
+A basic `SafeCopy` instance is:
 
 ```Haskell
-instance Version DataStructure where mode = Versioned 0 Nothing
+instance SafeCopy DataStructure where
+  getCopy = contained $ ...
+  putCopy = contained $ ...
+  kind = base
+  version = 0
 ```
 
-This instance allows the struture to be migrate to a newer one by, among other things, incrementing the version number.
+This instance allows the structure to be migrated to a newer one by, among other things, incrementing the version number.
 
-With `Happstack.State`, you can make a serialize instance for a data structure with Template Haskell magic: 
+You can make a `SafeCopy` instance for a data structure with Template Haskell magic: 
 
 ```Haskell
-$(deriveSerialize ''DataStructure)
+deriveSafeCopy 0 'base ''DataStructure
 ```
 
-If you have numbers or strings with special meanings (like id numbers) it's a good practice to use a newtype wrapper and make a basic `Serialize` instance for it.
+If you have numbers or strings with special meanings (like id numbers) it's a good practice to use a newtype wrapper and make a basic `SafeCopy` instance for it.
 
-If you find you need to declare `Serialize` instances for data structures not defined by hackage-server, put them in `Distribution.Server.Instances`.
+If you find you need to declare `SafeCopy` instances for data structures not defined by hackage-server, put them in `Distribution.Server.Instances`.
 
 ### Making a happstack-state component
 
