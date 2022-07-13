@@ -191,7 +191,7 @@ instance SafeCopy DataStructure where
   version = 0
 ```
 
-This instance allows the structure to be migrated to a newer one by, among other things, incrementing the version number.
+This instance allows the structure to be migrated to a newer one by, among other things, incrementing the version number. A simple example could be seen at [Data.SafeCopy](https://hackage.haskell.org/package/safecopy-0.10.4.2/docs/Data-SafeCopy.html).
 
 You can make a `SafeCopy` instance for a data structure with Template Haskell magic: 
 
@@ -266,3 +266,5 @@ Some tips:
  * It's a good idea to supply operations to query the entire component (defined
    as `ask`) and replace the entire component (defined as `put`). This is useful
    for backup.
+
+When you migrates to a newer version of a happstack-state structure, you may want new functions as well. While creating new functions is totally OK, only Query functions can be safely modified and deleted. Update functions shouldn't be deleted, and their signatures shouldn't be changed either. Only their implementation may be changed.
